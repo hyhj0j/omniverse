@@ -11,3 +11,4 @@
 |---|---|
 | 2026-11-25 | [AWS로 Omniverse 실습 환경 만들기 — 1일차](retrospectives/2026-11-25-aws-setup.md) |
 | 2026-11-30 | [OpenUSD 기초: Stage, Prim, Attribute, Relationship](retrospectives/2026-11-30-openusd-basics.md) |
+| 2026-12-15 | [GPU 하나를 확보하기까지 — 나의 첫 Omniverse 개발 환경 구축기](retrospectives/2026-12-15-Welcome-to-Omniverse.md) |
